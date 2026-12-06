@@ -26,7 +26,7 @@
 Instead of uploading gigabytes of private ShadowPlay, OBS Studio, AMD ReLive, or Steam Deck recordings to slow web tools that put you in a queue, cap your framerate at 30 FPS, and charge for "priority access," Game Drop processes **100% locally on your GPU**. It calculates bitrates with mathematical precision so your clip **never exceeds Discord's file size limits** (`8 MB`, `10 MB`, `25 MB`, `50 MB`, or `100 MB`), and drops it straight into your chosen Discord channels in one click.
 
 <p align="center">
-  <img src="src/assets/screenshot.jpg" alt="Game Drop Studio Interface" width="100%">
+  <img src="src/assets/gamedrop_screenshot.png" alt="Game Drop Studio Interface" width="100%">
 </p>
 
 ---
